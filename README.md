@@ -39,4 +39,4 @@ Big fan of clean code, clear writing, and meaningful products. I’ve built ever
 ---
 
 📫 **Let’s connect:**  
-[LinkedIn](https://www.linkedin.com/in/tiago-peixoto87) · [Twitter](https://twitter.com/) · [Email](mailto:tiagop@hey.com)
+[LinkedIn](https://www.linkedin.com/in/tiago-peixoto87) · [Email](mailto:tiagop@hey.com)
