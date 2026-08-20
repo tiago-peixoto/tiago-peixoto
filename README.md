@@ -15,7 +15,7 @@ Big fan of clean code, clear writing, and meaningful products. I’ve built ever
 ## 🚀 Work Highlights
 
 - 🏫 Helped build and scale **Sora Schools’** project-based learning platform from the ground up.  
-- ⚙️ Currently shaping the technical foundations at **Kizzy Labs** — backend, frontend, and architecture.  
+- ⚙️ Currently shaping the technical foundations at **Artemis** — backend, frontend, and architecture.  
 - 🧩 Simplified complex multi-service systems into clean monorepos powered by **GitHub Actions CI/CD**.  
 - 💬 Big believer that clear writing and communication are as valuable as clean code.
 
