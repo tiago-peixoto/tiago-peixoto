@@ -1,42 +1,28 @@
-# 👋 Hi, I’m Tiago Peixoto
+# 👋 Hi, I'm Tiago Peixoto
 
-I’m a generalist programmer who’s been turning messy ideas into real, working software for over 14 years.  
-Big fan of clean code, clear writing, and meaningful products. I’ve built everything from learning platforms to IoT systems — and I still get a kick out of a good debugging session.
+I'm a product engineer who's been turning messy ideas into real, working software for over 18 years. These days I do it with a crew of AI coding agents running in parallel, and guardrails that keep them from saying "done" when it isn't.
 
-💻 Mostly working with **Rust**, **Node.js**, and **React**  
-📘 Fluent in **Ruby** (even if it’s been a while)  
-🌎 Based in **Florianópolis, Brazil**  
-🎾 Debugger by trade, tennis player by choice  
+🛤️ **Ruby on Rails** for my own web apps  
+💻 **TypeScript**, **React** and **Node.js** at work, with some **Rust** along the way  
+🌎 Based in **Florianópolis, Brazil**, working remotely with US startups since 2020
 
-> 🛠️ *Building software that makes sense — clean, collaborative, and grounded in real-world problems.*
+## 🚢 Things I build
 
----
+- [**mesaTCG**](https://mesatcg.com.br): keeps in-person Pokémon card trades fair. Built with Rails. Serious business.
+- [**Luneta**](https://github.com/tiago-peixoto/luneta): a macOS app to point at your screen instead of describing it to an agent.
+- [**Grand Fleet**](https://github.com/tiago-peixoto/grand-fleet-herdr): 155 One Piece characters in a sidebar, so I know what my agents are doing. Less serious business.
+- [**claude-shapeup**](https://github.com/tiago-peixoto/claude-shapeup): Shape Up skills for Claude Code.
 
-## 🚀 Work Highlights
+## 🤝 Things I help build
 
-- 🏫 Helped build and scale **Sora Schools’** project-based learning platform from the ground up.  
-- ⚙️ Currently shaping the technical foundations at **Artemis** — backend, frontend, and architecture.  
-- 🧩 Simplified complex multi-service systems into clean monorepos powered by **GitHub Actions CI/CD**.  
-- 💬 Big believer that clear writing and communication are as valuable as clean code.
+- [**firstmate**](https://github.com/kunchenguid/firstmate): the orchestrator for parallel coding agents. I'm the #2 contributor ([merged PRs](https://github.com/kunchenguid/firstmate/pulls?q=is%3Apr+is%3Amerged+author%3Atiago-peixoto)).
+- [**no-mistakes**](https://github.com/kunchenguid/no-mistakes): reviews and tests code before it gets pushed ([merged PRs](https://github.com/kunchenguid/no-mistakes/pulls?q=is%3Apr+is%3Amerged+author%3Atiago-peixoto)).
 
----
+## 🧠 Fun facts
 
-## 📊 GitHub Activity
+- I believe clear writing is as valuable as clean code.
+- I've led teams, built products, and rewritten legacy code without losing my sense of humor.
+- I still believe **naming things** is one of the hardest problems in computer science.
+- Outside of work: husband, dad, tennis player, in that order. 🎾
 
-![Tiago's GitHub stats](https://github-readme-stats.vercel.app/api?username=tiago-peixoto&show_icons=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tiago-peixoto&layout=compact)
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=tiago-peixoto&theme=github)
-
----
-
-## 🧠 Fun Facts
-
-- Debugging is basically my form of meditation.  
-- I’ve led teams, built products, and rewritten legacy code without losing my sense of humor.  
-- I still believe **naming things** is one of the hardest problems in computer science.  
-- Outside of work: husband, dad, tennis player — in that order.
-
----
-
-📫 **Let’s connect:**  
-[LinkedIn](https://www.linkedin.com/in/tiago-peixoto87) · [Email](mailto:tiagop@hey.com)
+📫 [tiagop.dev.br](https://tiagop.dev.br) · [LinkedIn](https://www.linkedin.com/in/tiago-peixoto87) · [Email](mailto:tiagop@hey.com)
